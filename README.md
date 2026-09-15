@@ -3,9 +3,11 @@
 <h4>Tenho Tecnólogo em Ciência de Dados pela Anhanguera Educacional, com perfil híbrido unindo análise de dados e desenvolvimento Front-End(Angular, JavaScript). Experiência sólida em atendimento, otimizaçãode processos operacionais e análise de indicadores. Vivência práticaem automação de processos com Python, desenvolvimento deaplicações web responsivas e metodologias ágeis (Scrum/Kanban).Foco em gerar insights estratégicos e eficiência operacional.</h4>
 
 <h2>Estatísticas</h2>
-<div align = "center">
+<div align="center">
   <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=Pysrdafoice&theme=tokyonight" alt="GitHub Streak" />
   <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Pysrdafoice&theme=tokyonight" alt="Perfil e Linguagens" />
+   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Pysrdafoice&theme=tokyonight" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Pysrdafoice&theme=tokyonight" height="150" />
 </div>
 
 <h2 >Habilidades em:</h2>
